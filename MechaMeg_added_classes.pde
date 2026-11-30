@@ -19,10 +19,10 @@ Shark sharks                  = new Shark ();
 boolean mouseRel = false;
 boolean resizedone = false;
 
-boolean wave1active = false;
+boolean wave1active = true;
 boolean wave2active = false;
 boolean wave3active = false;
-boolean waveboss    = true;
+boolean waveboss    = false;
 
 int wave1inactive;
 int wave2inactive;
